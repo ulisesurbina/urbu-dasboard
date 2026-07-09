@@ -1,6 +1,6 @@
 # Cartera UUM · Dashboard
 
-**Versión: 1.0.0 (v1 — base oficial del proyecto)**
+**Versión: 1.0.0 (v1 — base del proyecto)**
 
 Este es el punto de partida oficial del proyecto. Cualquier cambio futuro debe
 hacerse a partir de estos archivos.

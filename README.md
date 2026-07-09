@@ -24,7 +24,7 @@ ya estaba correcto y coincide con la estructura real de la hoja
 ## Cómo se conecta
 
 1. Se abre `index.html` (localmente o desde donde esté hospedado).
-2. Se ingresa la URL del Web App de Apps Script (`.../exec`) y el token
+2. Se ingresa la URL del Web App de Apps Script (`.../exec`) y la contraseña
    (definido en la constante `TOKEN` del `Codigo.gs`).
 3. El dashboard se actualiza solo cada 60 segundos; también se puede
    actualizar manualmente o pausar la actualización automática.
